@@ -1,0 +1,110 @@
+name: Deploy to innovateandflourish.com
+# Started by hand from the Actions tab until the first upload is done.
+# reach = only tests that the server answers, check = also tests the login.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: reach = test the connection, check = test the login, live = upload the website
+        type: choice
+        options: [reach, check, live]
+        default: check
+permissions:
+  contents: read
+concurrency:
+  group: domain
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      MODE: ${{ inputs.mode }}
+      FTP_HOST: 39.qservers.net
+      MIRROR: >-
+        --reverse --no-perms --delete --exclude "^\.well-known/" --exclude "^cgi-bin/"
+        --exclude "^\.ftpquota$" --exclude "(^|/)error_log$"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build
+        run: node build.mjs && rm dist/config.sample.php
+      # Secrets are only given to the steps that need them, never to the build
+      - name: Write the server settings
+        if: inputs.mode != 'reach'
+        env:
+          CONTACT_TO: ${{ secrets.CONTACT_TO }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          ADMIN_EMAIL: ${{ secrets.ADMIN_EMAIL }}
+          ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+          CONTENT_TOKEN: ${{ secrets.CONTENT_TOKEN }}
+        run: |
+          for v in CONTACT_TO SMTP_PASSWORD; do [ -n "${!v}" ] || { echo "::error::A secret is missing: $v"; exit 1; }; done
+          for v in ADMIN_EMAIL ADMIN_PASSWORD CONTENT_TOKEN; do [ -n "${!v}" ] || echo "::warning::$v is not set, so the admin stays switched off"; done
+          php <<'PHP'
+          <?php
+          $e = fn(string $k): string => trim((string) getenv($k));
+          foreach (['CONTACT_TO', 'ADMIN_EMAIL'] as $k) if ($e($k) !== '' && !filter_var($e($k), FILTER_VALIDATE_EMAIL)) { echo "::error::$k is not a valid email address\n"; exit(1); }
+          if ($e('ADMIN_PASSWORD') !== '' && strlen($e('ADMIN_PASSWORD')) < 12) { echo "::error::ADMIN_PASSWORD needs at least 12 characters\n"; exit(1); }
+          $c = ['to' => $e('CONTACT_TO'), 'from' => 'website@innovateandflourish.com', 'password' => (string) getenv('SMTP_PASSWORD'), 'host' => getenv('FTP_HOST')];
+          if ($e('ADMIN_EMAIL') && $e('ADMIN_PASSWORD') && $e('CONTENT_TOKEN')) $c += ['admin_email' => $e('ADMIN_EMAIL'), 'admin_hash' => password_hash($e('ADMIN_PASSWORD'), PASSWORD_BCRYPT, ['cost' => 11]), 'repo_token' => $e('CONTENT_TOKEN'), 'repo' => getenv('GITHUB_REPOSITORY')];
+          file_put_contents('dist/config.php', "<?php\nreturn " . var_export($c, true) . ";\n");
+          PHP
+      # The host sends a valid certificate but leaves out the intermediate one.
+      # Fetch it, and accept it only if the whole chain leads to a trusted root.
+      - name: Verify the server certificate
+        run: |
+          cd "$RUNNER_TEMP"
+          timeout 20 bash -c "</dev/tcp/$FTP_HOST/21" 2>/dev/null || { echo "::error::The server does not answer on port 21"; exit 1; }
+          echo "The server answers."
+          timeout 30 openssl s_client -connect $FTP_HOST:21 -starttls ftp -servername $FTP_HOST </dev/null 2>/dev/null | openssl x509 -out server.pem
+          : > chain.pem; cp server.pem next.pem
+          for hop in 1 2 3; do
+            openssl verify -verify_hostname $FTP_HOST -untrusted chain.pem server.pem >/dev/null 2>&1 && break
+            url=$(openssl x509 -in next.pem -noout -ext authorityInfoAccess | sed -n 's/.*CA Issuers - URI://p' | head -1)
+            [ -n "$url" ] || break
+            curl -fsS --max-time 30 "$url" -o issuer.der
+            openssl x509 -inform DER -in issuer.der -out next.pem 2>/dev/null || openssl pkcs7 -inform DER -in issuer.der -print_certs | openssl x509 -out next.pem
+            cat next.pem >> chain.pem
+          done
+          openssl verify -verify_hostname $FTP_HOST -untrusted chain.pem server.pem
+          cat /etc/ssl/certs/ca-certificates.crt chain.pem > trusted.pem
+      - name: Install the upload tool
+        if: inputs.mode != 'reach'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp >/dev/null
+      - name: Test the login
+        if: inputs.mode != 'reach'
+        env:
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          cat > "$RUNNER_TEMP/open.lftp" <<EOF
+          set cmd:fail-exit yes
+          set net:max-retries 2
+          set net:timeout 30
+          set ftp:ssl-force yes
+          set ftp:ssl-protect-data yes
+          set ssl:verify-certificate yes
+          set ssl:ca-file $RUNNER_TEMP/trusted.pem
+          open --user "$FTP_USERNAME" --env-password ftp://$FTP_HOST
+          EOF
+          { cat "$RUNNER_TEMP/open.lftp"; echo "cls -1a"; } > "$RUNNER_TEMP/list.lftp"
+          lftp -f "$RUNNER_TEMP/list.lftp" > "$RUNNER_TEMP/files.txt" 2>/dev/null || { echo "::error::Could not log in to the server"; exit 1; }
+          echo "Login works."
+          # The upload removes old files, so make sure this really is the website folder
+          # (or, for the very first upload, an empty folder)
+          grep -qxE 'version\.json' "$RUNNER_TEMP/files.txt" || ! grep -qvE '^(\.{1,2}|\.well-known|cgi-bin|\.ftpquota|error_log)/?$' "$RUNNER_TEMP/files.txt" || { echo "::error::This does not look like the website folder"; exit 1; }
+          # This log is public, so only a count is shown, never file names or addresses
+          { cat "$RUNNER_TEMP/open.lftp"; echo "find ."; } > "$RUNNER_TEMP/find.lftp"
+          lftp -f "$RUNNER_TEMP/find.lftp" > "$RUNNER_TEMP/all.txt" 2>/dev/null || { echo "::error::Could not list the server files"; exit 1; }
+          sed 's#^\./##' "$RUNNER_TEMP/all.txt" | grep -vE '^$|/$|^\.well-known/|^cgi-bin/|^\.ftpquota$|(^|/)error_log$|://' | sort > "$RUNNER_TEMP/there.txt"
+          (cd dist && find . -type f | sed 's#^\./##' | sort) > "$RUNNER_TEMP/ours.txt"
+          echo "Old files that will be removed: $(comm -23 "$RUNNER_TEMP/there.txt" "$RUNNER_TEMP/ours.txt" | wc -l)"
+      - name: Upload the website
+        if: github.event_name == 'push' || inputs.mode == 'live'
+        env:
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          { cat "$RUNNER_TEMP/open.lftp"; echo "mirror $MIRROR --parallel=3 dist/ ./"; } > "$RUNNER_TEMP/up.lftp"
+          lftp -f "$RUNNER_TEMP/up.lftp" > "$RUNNER_TEMP/up.txt" 2>&1 || { echo "::error::The upload failed"; sed -E 's#[a-z]+://[^ ]*#(address hidden)#g' "$RUNNER_TEMP/up.txt" | tail -5; exit 1; }
+          echo "Uploaded."
