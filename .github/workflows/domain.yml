@@ -1,7 +1,9 @@
 name: Deploy to innovateandflourish.com
-# Started by hand from the Actions tab until the first upload is done.
+# Every push to main updates the live site. It can also be started by hand from the Actions tab:
 # reach = only tests that the server answers, check = also tests the login.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       mode:

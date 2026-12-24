@@ -11,7 +11,7 @@ Static website for innovateandflourish.com. No WordPress and no database.
 
     node build.mjs
 
-Every push to `main` updates the GitHub Pages copy. The live site is uploaded with the "Deploy to innovateandflourish.com" action. The upload also removes files from `public_html` that are not part of the site, except `.well-known` and `cgi-bin`.
+Every push to `main` updates the live site and the GitHub Pages copy. The upload also removes files from `public_html` that are not part of the site, except `.well-known` and `cgi-bin`.
 
 ## Contact form
 
