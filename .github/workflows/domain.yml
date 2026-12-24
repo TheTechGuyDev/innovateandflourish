@@ -39,7 +39,7 @@ jobs:
           ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
           CONTENT_TOKEN: ${{ secrets.CONTENT_TOKEN }}
         run: |
-          for v in CONTACT_TO SMTP_PASSWORD; do [ -n "${!v}" ] || { echo "::error::A secret is missing: $v"; exit 1; }; done
+          for v in CONTACT_TO SMTP_PASSWORD; do [ -n "${!v}" ] || { echo "::error::A secret is missing: $v"; [ "$MODE" = check ] || exit 1; }; done
           for v in ADMIN_EMAIL ADMIN_PASSWORD CONTENT_TOKEN; do [ -n "${!v}" ] || echo "::warning::$v is not set, so the admin stays switched off"; done
           php <<'PHP'
           <?php
@@ -91,6 +91,11 @@ jobs:
           { cat "$RUNNER_TEMP/open.lftp"; echo "cls -1a"; } > "$RUNNER_TEMP/list.lftp"
           lftp -f "$RUNNER_TEMP/list.lftp" > "$RUNNER_TEMP/files.txt" 2>/dev/null || { echo "::error::Could not log in to the server"; exit 1; }
           echo "Login works."
+          if grep -qE '^wp-config\.php$' "$RUNNER_TEMP/files.txt"; then
+            echo "WordPress is still in this folder, so it is the right one."
+            [ "$MODE" = check ] && exit 0
+            echo "::error::Move WordPress out of the folder first"; exit 1
+          fi
           # The upload removes old files, so make sure this really is the website folder
           # (or, for the very first upload, an empty folder)
           grep -qxE 'version\.json' "$RUNNER_TEMP/files.txt" || ! grep -qvE '^(\.{1,2}|\.well-known|cgi-bin|\.ftpquota|error_log)/?$' "$RUNNER_TEMP/files.txt" || { echo "::error::This does not look like the website folder"; exit 1; }
