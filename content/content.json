@@ -1,687 +1,687 @@
 {
-  "site": {
-    "name": "Innovate & Flourish",
-    "url": "https://innovateandflourish.com",
-    "tagline": "Elevate your business to new heights with our expert guidance. We help businesses flourish and scale to the next level through innovation.",
-    "phone": "+1 (276) 258-9708",
-    "email": "info@innovateandflourish.com",
-    "address": "",
-    "mapQuery": "",
-    "show": {
-      "phone": true,
-      "email": true,
-      "address": false,
-      "social": false
-    },
-    "social": {
-      "facebook": "",
-      "instagram": "",
-      "linkedin": "",
-      "twitter": "",
-      "youtube": "",
-      "tiktok": ""
-    },
-    "colors": {
-      "navy": "#1b2550",
-      "indigo": "#30407f",
-      "blue": "#2563d4",
-      "sky": "#eaf1ff"
-    },
-    "logoLight": "logo-white.png",
-    "logoDark": "logo.png",
-    "icon": "icon.png",
-    "share": "team-meeting",
-    "allServices": "All services",
-    "bookButton": {
-      "text": "Book a Session",
-      "page": "booking"
-    },
-    "footer": {
-      "columns": [
-        {
-          "title": "Company",
-          "links": [
-            {
-              "label": "Home",
-              "page": ""
-            },
-            {
-              "label": "About Us",
-              "page": "about"
-            },
-            {
-              "label": "Services",
-              "page": "services"
-            },
-            {
-              "label": "Contact Us",
-              "page": "contact"
-            }
-          ]
+    "site": {
+        "name": "Innovate & Flourish",
+        "url": "https://innovateandflourish.com",
+        "tagline": "Elevate your business to new heights with our expert guidance. We help businesses flourish and scale to the next level through innovation.",
+        "phone": "+1 (276) 258-9708",
+        "email": "info@innovateandflourish.com",
+        "address": "",
+        "mapQuery": "",
+        "show": {
+            "phone": true,
+            "email": true,
+            "address": false,
+            "social": false
         },
-        {
-          "title": "Quick Links",
-          "links": [
-            {
-              "label": "Business and Project Consulting",
-              "page": "business-and-project-consulting"
-            },
-            {
-              "label": "Business Assessment & Diagnosis",
-              "page": "business-assessment-diagnosis"
-            },
-            {
-              "label": "Business Process & System Design",
-              "page": "business-process-system-design"
-            },
-            {
-              "label": "Technology & Data Solutions",
-              "page": "technology-data-solutions"
-            },
-            {
-              "label": "Partnerships & Acquisitions",
-              "page": "partnerships-acquisitions"
-            }
-          ]
+        "social": {
+            "facebook": "",
+            "instagram": "",
+            "linkedin": "",
+            "twitter": "",
+            "youtube": "",
+            "tiktok": ""
+        },
+        "colors": {
+            "navy": "#1b2550",
+            "indigo": "#30407f",
+            "blue": "#2563d4",
+            "sky": "#eaf1ff"
+        },
+        "logoLight": "logo-white.png",
+        "logoDark": "logo.png",
+        "icon": "icon.png",
+        "share": "team-meeting",
+        "allServices": "All services",
+        "bookButton": {
+            "text": "Book a Session",
+            "page": "booking"
+        },
+        "footer": {
+            "columns": [
+                {
+                    "title": "Company",
+                    "links": [
+                        {
+                            "label": "Home",
+                            "page": ""
+                        },
+                        {
+                            "label": "About Us",
+                            "page": "about"
+                        },
+                        {
+                            "label": "Services",
+                            "page": "services"
+                        },
+                        {
+                            "label": "Contact Us",
+                            "page": "contact"
+                        }
+                    ]
+                },
+                {
+                    "title": "Quick Links",
+                    "links": [
+                        {
+                            "label": "Business and Project Consulting",
+                            "page": "business-and-project-consulting"
+                        },
+                        {
+                            "label": "Business Assessment & Diagnosis",
+                            "page": "business-assessment-diagnosis"
+                        },
+                        {
+                            "label": "Business Process & System Design",
+                            "page": "business-process-system-design"
+                        },
+                        {
+                            "label": "Technology & Data Solutions",
+                            "page": "technology-data-solutions"
+                        },
+                        {
+                            "label": "Partnerships & Acquisitions",
+                            "page": "partnerships-acquisitions"
+                        }
+                    ]
+                }
+            ],
+            "contact": true,
+            "contactTitle": "Contact",
+            "copyright": "Copyright © {year} Innovate & Flourish. All rights reserved."
+        },
+        "missing": {
+            "title": "This page is not here",
+            "text": "It may have moved when the website was rebuilt.",
+            "button": "Go to the home page"
         }
-      ],
-      "contact": true,
-      "contactTitle": "Contact",
-      "copyright": "Copyright © {year} Innovate & Flourish. All rights reserved."
     },
-    "missing": {
-      "title": "This page is not here",
-      "text": "It may have moved when the website was rebuilt.",
-      "button": "Go to the home page"
-    }
-  },
-  "pages": [
-    {
-      "slug": "",
-      "nav": "Home",
-      "title": "Innovate & Flourish | Business consulting, strategy and growth",
-      "description": "Expert guidance that helps small and medium-sized businesses flourish and scale through innovation, strategic partnerships and acquisitions.",
-      "sections": [
+    "pages": [
         {
-          "type": "hero",
-          "title": "Transform Your Business Goals Into Reality",
-          "text": "Elevate your business to new heights with our expert guidance. We help businesses flourish and scale to the next level through innovation. We also form strategic partnerships with businesses to maximize success and acquire businesses that align with our strategic plans.",
-          "button": "Book a Session",
-          "link": "booking",
-          "button2": "Learn More",
-          "link2": "about",
-          "image": "team-meeting",
-          "alt": "Four colleagues smiling over a laptop at a meeting table"
+            "slug": "",
+            "nav": "Home",
+            "title": "Innovate & Flourish | Business consulting, strategy and growth",
+            "description": "Expert guidance that helps small and medium-sized businesses flourish and scale through innovation, strategic partnerships and acquisitions.",
+            "sections": [
+                {
+                    "type": "hero",
+                    "title": "Transform Your Business Goals Into Reality Now",
+                    "text": "Elevate your business to new heights with our expert guidance. We help businesses flourish and scale to the next level through innovation. We also form strategic partnerships with businesses to maximize success and acquire businesses that align with our strategic plans.",
+                    "button": "Book a Session",
+                    "link": "booking",
+                    "button2": "Learn More",
+                    "link2": "about",
+                    "image": "team-meeting",
+                    "alt": "Four colleagues smiling over a laptop at a meeting table"
+                },
+                {
+                    "type": "services",
+                    "style": "list",
+                    "title": "Our Services"
+                },
+                {
+                    "type": "points",
+                    "title": "Why Choose Us?",
+                    "items": [
+                        {
+                            "icon": "building-2",
+                            "title": "Industry Expertise",
+                            "text": "Extensive experience across diverse industries, ensuring relevant insights and proven solutions."
+                        },
+                        {
+                            "icon": "target",
+                            "title": "Tailored Approach",
+                            "text": "Customized strategies to meet the unique challenges and goals of each client."
+                        },
+                        {
+                            "icon": "award",
+                            "title": "Proven Results",
+                            "text": "A track record of enabling organizations to achieve significant improvements in efficiency, collaboration, and outcomes."
+                        },
+                        {
+                            "icon": "handshake",
+                            "title": "Collaborative Partnership",
+                            "text": "Working closely with your team to foster alignment, knowledge transfer, and long-term value."
+                        }
+                    ]
+                },
+                {
+                    "type": "cta",
+                    "title": "Join Our Professional Community",
+                    "text": "Connect with like-minded professionals, share expertise, and grow together. Our community is built on collaboration, knowledge sharing, and mutual success.",
+                    "button": "Book a Session",
+                    "link": "booking"
+                }
+            ]
         },
         {
-          "type": "services",
-          "style": "list",
-          "title": "Our Services"
+            "slug": "services",
+            "nav": "Services",
+            "title": "Our Services | Innovate & Flourish",
+            "description": "Business and project consulting, assessment and diagnosis, process and system design, technology and data solutions, partnerships and acquisitions.",
+            "sections": [
+                {
+                    "type": "banner",
+                    "title": "Our Services"
+                },
+                {
+                    "type": "services",
+                    "style": "cards"
+                },
+                {
+                    "type": "cta",
+                    "title": "Join Our Professional Community",
+                    "text": "Connect with like-minded professionals, share expertise, and grow together. Our community is built on collaboration, knowledge sharing, and mutual success.",
+                    "button": "Book a Session",
+                    "link": "booking"
+                }
+            ]
         },
         {
-          "type": "points",
-          "title": "Why Choose Us?",
-          "items": [
-            {
-              "icon": "building-2",
-              "title": "Industry Expertise",
-              "text": "Extensive experience across diverse industries, ensuring relevant insights and proven solutions."
-            },
-            {
-              "icon": "target",
-              "title": "Tailored Approach",
-              "text": "Customized strategies to meet the unique challenges and goals of each client."
-            },
-            {
-              "icon": "award",
-              "title": "Proven Results",
-              "text": "A track record of enabling organizations to achieve significant improvements in efficiency, collaboration, and outcomes."
-            },
-            {
-              "icon": "handshake",
-              "title": "Collaborative Partnership",
-              "text": "Working closely with your team to foster alignment, knowledge transfer, and long-term value."
-            }
-          ]
+            "slug": "about",
+            "nav": "About Us",
+            "title": "About Us | Innovate & Flourish",
+            "description": "Seasoned consultants with diverse industry experience, helping small and medium-sized businesses prepare for growth and acquisition.",
+            "sections": [
+                {
+                    "type": "banner",
+                    "title": "About Us",
+                    "text": "Whatever your business goals for the future, we are ready to collaborate with you to develop a solution to get you there."
+                },
+                {
+                    "type": "intro",
+                    "title": "Who We Are",
+                    "text": [
+                        "Innovate and Flourish provides business consulting services to help achieve your business goals. We also help position small to medium sized businesses for growth and acquisition.",
+                        "We understand the complexities of organizational dynamics and provide insights that lead to actionable results. Our team comprises seasoned consultants with diverse industry experience and a proven track record of success."
+                    ],
+                    "image": "reviewing-reports",
+                    "alt": "Two people going through printed charts together",
+                    "stats": [
+                        {
+                            "number": "15+",
+                            "label": "Projects Completed"
+                        },
+                        {
+                            "number": "5+",
+                            "label": "Industries Served"
+                        },
+                        {
+                            "number": "10+",
+                            "label": "Years Experience"
+                        }
+                    ]
+                },
+                {
+                    "type": "points",
+                    "title": "Our Core Services",
+                    "text": "Comprehensive business consulting solutions tailored to your needs",
+                    "items": [
+                        {
+                            "icon": "user-check",
+                            "title": "Experienced Professionals",
+                            "text": "We help businesses navigate challenges and achieve their strategic goals. By conducting thorough assessments to identify gaps, we guide businesses in developing actionable roadmaps, optimizing processes, and recommending transformative changes."
+                        },
+                        {
+                            "icon": "target",
+                            "title": "Customized Solutions",
+                            "text": "Our approach involves a careful assessment of your business, the dynamic market landscape, and emerging trends, utilizing our extensive expertise and industry knowledge to craft innovative solutions tailored to your strategic objectives."
+                        },
+                        {
+                            "icon": "lightbulb",
+                            "title": "Technology & Innovation",
+                            "text": "As a team of experienced professionals from various industries, we are committed to assisting small and medium-sized businesses in reaching their strategic objectives through analyzing and improving business processes, leveraging technology solutions, and implementing innovative strategies."
+                        }
+                    ]
+                },
+                {
+                    "type": "values",
+                    "title": "Our Values",
+                    "items": [
+                        {
+                            "title": "Excellence",
+                            "text": "We strive for excellence in every project, delivering high-quality solutions that exceed expectations."
+                        },
+                        {
+                            "title": "Innovation",
+                            "text": "We embrace innovative approaches and cutting-edge technologies to solve complex business challenges."
+                        },
+                        {
+                            "title": "Growth",
+                            "text": "We are dedicated to driving sustainable growth for our clients and their businesses."
+                        },
+                        {
+                            "title": "Partnership",
+                            "text": "We build long-term partnerships based on trust, collaboration, and mutual success."
+                        }
+                    ]
+                },
+                {
+                    "type": "cta",
+                    "title": "Join Our Professional Community",
+                    "text": "Connect with like-minded professionals, share expertise, and grow together. Our community is built on collaboration, knowledge sharing, and mutual success.",
+                    "button": "Book a Session",
+                    "link": "booking"
+                }
+            ]
         },
         {
-          "type": "cta",
-          "title": "Join Our Professional Community",
-          "text": "Connect with like-minded professionals, share expertise, and grow together. Our community is built on collaboration, knowledge sharing, and mutual success.",
-          "button": "Book a Session",
-          "link": "booking"
+            "slug": "contact",
+            "nav": "Contact",
+            "title": "Contact Us | Innovate & Flourish",
+            "description": "Talk to Innovate & Flourish about your strategic objectives. Monday to Friday, 8am to 4pm MST.",
+            "sections": [
+                {
+                    "type": "banner",
+                    "title": "Contact Us",
+                    "text": "Ready to transform your business? Let's discuss how we can help you achieve your strategic objectives and drive sustainable growth."
+                },
+                {
+                    "type": "contact",
+                    "title": "Get in touch",
+                    "hoursTitle": "Business Hours",
+                    "hoursText": "We're here when you need us",
+                    "hours": "Mon-Fri: 8am to 4pm MST",
+                    "emailTitle": "Mail Us",
+                    "emailText": "Send us an email anytime",
+                    "phoneTitle": "Call Us",
+                    "phoneText": "Mon-Fri from 8am to 4pm MST",
+                    "form": {
+                        "name": "Name",
+                        "email": "Email",
+                        "message": "Message",
+                        "button": "Send"
+                    }
+                }
+            ]
+        },
+        {
+            "slug": "booking",
+            "nav": "Book a Session",
+            "noMenu": true,
+            "title": "Book a Session | Innovate & Flourish",
+            "description": "Choose a time to talk with Innovate & Flourish.",
+            "sections": [
+                {
+                    "type": "banner",
+                    "title": "Booking"
+                },
+                {
+                    "type": "booking",
+                    "url": "https://calendly.com/innovateandflourish",
+                    "button": "Open the calendar in a new tab"
+                }
+            ]
+        },
+        {
+            "slug": "business-and-project-consulting",
+            "nav": "Business and Project Consulting",
+            "parent": "services",
+            "title": "Business and Project Consulting | Innovate & Flourish",
+            "description": "Our Business Consulting and Project Advisory Services are designed to help organizations successfully execute their strategic initiatives while maximizing…",
+            "card": {
+                "image": "strategy",
+                "alt": "Diagram of connected steps over a city skyline",
+                "text": "Our Business Consulting and Project Advisory Services are designed to help organizations successfully execute their strategic initiatives while maximizing efficiency, mitigating risks, and delivering value."
+            },
+            "sections": [
+                {
+                    "type": "banner",
+                    "title": "Business and Project Consulting"
+                },
+                {
+                    "type": "detail",
+                    "image": "strategy",
+                    "alt": "Diagram of connected steps over a city skyline",
+                    "text": [
+                        "Our Business Consulting and Project Advisory Services are designed to help organizations successfully execute their strategic initiatives while maximizing efficiency, mitigating risks, and delivering value. We partner with clients to provide tailored solutions that align with their goals, ensuring seamless execution and measurable outcomes.",
+                        "Whether you are launching a new initiative, enhancing your current project management practices, or driving complex programs, our business consulting and project advisory services provide the expertise and support needed to achieve success."
+                    ],
+                    "listTitle": "Other Services",
+                    "helpTitle": "How can we help you?",
+                    "helpText": "We're here to support your goals—whether it's solving a problem, exploring new ideas, or streamlining your workflow. Let us know what you need.",
+                    "button": "Contact Us",
+                    "link": "contact"
+                },
+                {
+                    "type": "points",
+                    "hidden": true,
+                    "title": "Why Choose Us?",
+                    "items": [
+                        {
+                            "icon": "building-2",
+                            "title": "Industry Expertise",
+                            "text": "Extensive experience across diverse industries, ensuring relevant insights and proven solutions."
+                        },
+                        {
+                            "icon": "target",
+                            "title": "Tailored Approach",
+                            "text": "Customized strategies to meet the unique challenges and goals of each client."
+                        },
+                        {
+                            "icon": "award",
+                            "title": "Proven Results",
+                            "text": "A track record of enabling organizations to achieve significant improvements in efficiency, collaboration, and outcomes."
+                        },
+                        {
+                            "icon": "handshake",
+                            "title": "Collaborative Partnership",
+                            "text": "Working closely with your team to foster alignment, knowledge transfer, and long-term value."
+                        }
+                    ]
+                },
+                {
+                    "type": "related",
+                    "title": "Featured Thinking",
+                    "pages": [
+                        "business-assessment-diagnosis",
+                        "business-process-system-design"
+                    ]
+                }
+            ]
+        },
+        {
+            "slug": "business-assessment-diagnosis",
+            "nav": "Business Assessment & Diagnosis",
+            "parent": "services",
+            "title": "Business Assessment & Diagnosis | Innovate & Flourish",
+            "description": "Our business assessment practice area involves a comprehensive evaluation of the internal structure, operations, culture, and effectiveness.",
+            "card": {
+                "image": "assessment",
+                "alt": "Three colleagues reviewing results at a boardroom table",
+                "text": "Our business assessment practice area involves a comprehensive evaluation of the internal structure, operations, culture, and effectiveness."
+            },
+            "sections": [
+                {
+                    "type": "banner",
+                    "title": "Business Assessment & Diagnosis"
+                },
+                {
+                    "type": "detail",
+                    "image": "assessment",
+                    "alt": "Three colleagues reviewing results at a boardroom table",
+                    "text": [
+                        "Our business assessment practice area involves a comprehensive evaluation of the internal structure, operations, culture, and effectiveness. The purpose of this assessment is to identify strengths, weaknesses, opportunities, and threats to improve overall performance and align the business with its goals and strategy.",
+                        "This assessment may be undertaken as a precursor to strategic planning, transformation efforts, or to improve decision-making and resource allocation. It provides actionable insights and recommendations to improve business health, performance, and sustainability, ensuring the organization is well-positioned to meet its goals and adapt to future challenges.",
+                        "Within the business diagnosis practice, we offer tailored services focused on specific areas of the business."
+                    ],
+                    "listTitle": "Other Services",
+                    "helpTitle": "How can we help you?",
+                    "helpText": "We're here to support your goals—whether it's solving a problem, exploring new ideas, or streamlining your workflow. Let us know what you need.",
+                    "button": "Contact Us",
+                    "link": "contact"
+                },
+                {
+                    "type": "points",
+                    "hidden": true,
+                    "title": "Why Choose Us?",
+                    "items": [
+                        {
+                            "icon": "award",
+                            "title": "Proven Expertise",
+                            "text": "Our team comprises seasoned consultants with diverse industry experience and a track record of success. We understand the complexities of organizational dynamics and provide insights that lead to actionable results."
+                        },
+                        {
+                            "icon": "target",
+                            "title": "Customized Solutions",
+                            "text": "We believe that every organization is unique. Our assessments are tailored to your specific needs, ensuring we address your challenges and align with your goals."
+                        },
+                        {
+                            "icon": "chart-line",
+                            "title": "Data-Driven Approach",
+                            "text": "Using advanced tools and analytics, we provide evidence-based insights that enable you to make informed decisions. Our assessments go beyond surface-level observations, delivering a comprehensive view of your organization."
+                        },
+                        {
+                            "icon": "compass",
+                            "title": "Holistic Perspective",
+                            "text": "We examine your organization from multiple angles, including leadership, culture, processes, and performance, to identify opportunities for improvement and growth."
+                        },
+                        {
+                            "icon": "users",
+                            "title": "Collaborative Process",
+                            "text": "Partnering with us means you’re part of the journey. We work closely with your team to ensure our recommendations are practical, achievable, and embraced by stakeholders."
+                        },
+                        {
+                            "icon": "trending-up",
+                            "title": "Commitment to Results",
+                            "text": "Your success is our priority. We measure our performance by the tangible improvements we help you achieve, whether it’s enhancing productivity, streamlining operations, or fostering a stronger organizational culture."
+                        }
+                    ]
+                },
+                {
+                    "type": "related",
+                    "title": "Featured Thinking",
+                    "pages": [
+                        "business-and-project-consulting",
+                        "business-process-system-design"
+                    ]
+                }
+            ]
+        },
+        {
+            "slug": "business-process-system-design",
+            "nav": "Business Process & System Design",
+            "parent": "services",
+            "title": "Business Process & System Design | Innovate & Flourish",
+            "description": "In business process design, we help with strategic and methodical creation and optimization of workflows within an organization to improve efficiency…",
+            "card": {
+                "image": "process-design",
+                "alt": "Two consultants mapping a workflow on a whiteboard",
+                "text": "In business process design, we help with strategic and methodical creation and optimization of workflows within an organization to improve efficiency, reduce costs, and achieve specific business objectives."
+            },
+            "sections": [
+                {
+                    "type": "banner",
+                    "title": "Business Process & System Design"
+                },
+                {
+                    "type": "detail",
+                    "image": "process-design",
+                    "alt": "Two consultants mapping a workflow on a whiteboard",
+                    "text": [
+                        "In business process design, we help with strategic and methodical creation and optimization of workflows within an organization to improve efficiency, reduce costs, and achieve specific business objectives. This service involves analyzing existing processes, identifying inefficiencies or bottlenecks, and creating streamlined processes that align with the strategic goals.",
+                        "Our approach includes designing new, more efficient processes, and continuously monitoring them for optimization, and emphasizes efficiency, automation, and alignment with the goals, while also ensuring employee buy-in and adaptability.",
+                        "Our goal is to design processes that are effective, efficient, flexible, and customer oriented."
+                    ],
+                    "listTitle": "Other Services",
+                    "helpTitle": "How can we help you?",
+                    "helpText": "We're here to support your goals—whether it's solving a problem, exploring new ideas, or streamlining your workflow. Let us know what you need.",
+                    "button": "Contact Us",
+                    "link": "contact"
+                },
+                {
+                    "type": "points",
+                    "hidden": true,
+                    "title": "Why Choose Us?",
+                    "items": [
+                        {
+                            "icon": "award",
+                            "title": "Proven Expertise",
+                            "text": "Our team brings years of experience in analyzing and redesigning business processes across industries, ensuring solutions that are both innovative and practical."
+                        },
+                        {
+                            "icon": "target",
+                            "title": "Custom-Tailored Solutions",
+                            "text": "We understand that every business is unique, and our approach is designed to address specific operational challenges and goals."
+                        },
+                        {
+                            "icon": "chart-line",
+                            "title": "Data-Driven Approach",
+                            "text": "Leveraging advanced analytics tools, we provide insights that guide precise and impactful process improvements."
+                        },
+                        {
+                            "icon": "layers",
+                            "title": "End-to-End Support",
+                            "text": "From initial assessments to implementation and continuous optimization, we stay with you throughout your transformation journey."
+                        },
+                        {
+                            "icon": "trending-up",
+                            "title": "Measurable Results",
+                            "text": "Our strategies are focused on delivering tangible outcomes, such as cost savings, increased efficiency, and improved customer satisfaction."
+                        }
+                    ]
+                },
+                {
+                    "type": "related",
+                    "title": "Featured Thinking",
+                    "pages": [
+                        "business-and-project-consulting",
+                        "business-assessment-diagnosis"
+                    ]
+                }
+            ]
+        },
+        {
+            "slug": "technology-data-solutions",
+            "nav": "Technology & Data Solutions",
+            "parent": "services",
+            "title": "Technology & Data Solutions | Innovate & Flourish",
+            "description": "Through our technology consulting practice, our team provides expert advice, strategic planning, and practical implementation solutions to help businesses…",
+            "card": {
+                "image": "technology",
+                "alt": "Team around a table of data displays in a server room",
+                "text": "Through our technology consulting practice, our team provides expert advice, strategic planning, and practical implementation solutions to help businesses optimize their use of technology."
+            },
+            "sections": [
+                {
+                    "type": "banner",
+                    "title": "Technology & Data Solutions"
+                },
+                {
+                    "type": "detail",
+                    "image": "technology",
+                    "alt": "Team around a table of data displays in a server room",
+                    "text": [
+                        "Through our technology consulting practice, our team provides expert advice, strategic planning, and practical implementation solutions to help businesses optimize their use of technology. We work with businesses to improve efficiency, solve technical challenges, and align technology with business goals.",
+                        "The key areas of technology consulting practice include IT strategy and planning, digital transformation, cybersecurity and risk management, cloud computing, data and analytics, and emerging technologies.",
+                        "Our data-driven business solutions involve the use of data analytics, insights, and technologies to inform decision-making, improve business processes, and drive innovation. These solutions help our clients to harness the power of data—whether from customers, markets, operations, or internal processes—to optimize performance, enhance customer experience, and gain a competitive edge.",
+                        "Our goal is to allow businesses to leverage data as a core asset, transforming raw information into actionable insights that drive strategic decisions, operational efficiency, and customer satisfaction."
+                    ],
+                    "listTitle": "Other Services",
+                    "helpTitle": "How can we help you?",
+                    "helpText": "We're here to support your goals—whether it's solving a problem, exploring new ideas, or streamlining your workflow. Let us know what you need.",
+                    "button": "Contact Us",
+                    "link": "contact"
+                },
+                {
+                    "type": "points",
+                    "hidden": true,
+                    "title": "Why Choose Us?",
+                    "items": [
+                        {
+                            "icon": "award",
+                            "title": "Proven Expertise",
+                            "text": "Our team brings years of experience in analyzing and redesigning business processes across industries, ensuring solutions that are both innovative and practical."
+                        },
+                        {
+                            "icon": "target",
+                            "title": "Custom-Tailored Solutions",
+                            "text": "We understand that every business is unique, and our approach is designed to address specific operational challenges and goals."
+                        },
+                        {
+                            "icon": "chart-line",
+                            "title": "Data-Driven Approach",
+                            "text": "Leveraging advanced analytics tools, we provide insights that guide precise and impactful process improvements."
+                        },
+                        {
+                            "icon": "layers",
+                            "title": "End-to-End Support",
+                            "text": "From initial assessments to implementation and continuous optimization, we stay with you throughout your transformation journey."
+                        },
+                        {
+                            "icon": "trending-up",
+                            "title": "Measurable Results",
+                            "text": "Our strategies are focused on delivering tangible outcomes, such as cost savings, increased efficiency, and improved customer satisfaction."
+                        }
+                    ]
+                },
+                {
+                    "type": "related",
+                    "title": "Featured Thinking",
+                    "pages": [
+                        "business-and-project-consulting",
+                        "business-assessment-diagnosis"
+                    ]
+                }
+            ]
+        },
+        {
+            "slug": "partnerships-acquisitions",
+            "nav": "Partnerships & Acquisitions",
+            "parent": "services",
+            "title": "Partnerships & Acquisitions | Innovate & Flourish",
+            "description": "Innovate & Flourish is a dynamic organization dedicated to business consulting, strategic acquisition, growth, and revitalization of small businesses.",
+            "card": {
+                "image": "handshake",
+                "alt": "Two business partners shaking hands",
+                "text": "Innovate & Flourish is a dynamic organization dedicated to business consulting, strategic acquisition, growth, and revitalization of small businesses."
+            },
+            "sections": [
+                {
+                    "type": "banner",
+                    "title": "Partnerships & Acquisitions"
+                },
+                {
+                    "type": "detail",
+                    "image": "handshake",
+                    "alt": "Two business partners shaking hands",
+                    "text": [
+                        "Innovate & Flourish is a dynamic organization dedicated to business consulting, strategic acquisition, growth, and revitalization of small businesses. Our mission is to unlock the potential of small and medium-sized enterprises by providing the resources, expertise, and operational support they need to thrive in competitive markets.",
+                        "With experience across diverse industries, we prioritize sustainable growth and long-term value creation. We collaborate closely with business owners, respecting the legacy and culture of each organization while implementing tailored strategies to enhance profitability, streamline operations, and expand market reach.",
+                        "At Innovate & Flourish, we are driven by a commitment to fostering entrepreneurship, creating opportunities for employees, and strengthening local economies. By acquiring and investing in promising businesses, we aim to build a portfolio of thriving enterprises that make a meaningful impact in their communities."
+                    ],
+                    "listTitle": "Other Services",
+                    "helpTitle": "How can we help you?",
+                    "helpText": "We're here to support your goals—whether it's solving a problem, exploring new ideas, or streamlining your workflow. Let us know what you need.",
+                    "button": "Contact Us",
+                    "link": "contact"
+                },
+                {
+                    "type": "points",
+                    "hidden": true,
+                    "title": "Why Choose Us?",
+                    "items": [
+                        {
+                            "icon": "award",
+                            "title": "Proven Expertise",
+                            "text": "Our team comprises seasoned consultants with diverse industry experience and a track record of success. We understand the complexities of organizational dynamics and provide insights that lead to actionable results."
+                        },
+                        {
+                            "icon": "target",
+                            "title": "Customized Solutions",
+                            "text": "We believe that every organization is unique. Our assessments are tailored to your specific needs, ensuring we address your challenges and align with your goals."
+                        },
+                        {
+                            "icon": "chart-line",
+                            "title": "Data-Driven Approach",
+                            "text": "Using advanced tools and analytics, we provide evidence-based insights that enable you to make informed decisions. Our assessments go beyond surface-level observations, delivering a comprehensive view of your organization."
+                        },
+                        {
+                            "icon": "compass",
+                            "title": "Holistic Perspective",
+                            "text": "We examine your organization from multiple angles, including leadership, culture, processes, and performance, to identify opportunities for improvement and growth."
+                        },
+                        {
+                            "icon": "users",
+                            "title": "Collaborative Process",
+                            "text": "Partnering with us means you’re part of the journey. We work closely with your team to ensure our recommendations are practical, achievable, and embraced by stakeholders."
+                        },
+                        {
+                            "icon": "trending-up",
+                            "title": "Commitment to Results",
+                            "text": "Your success is our priority. We measure our performance by the tangible improvements we help you achieve, whether it’s enhancing productivity, streamlining operations, or fostering a stronger organizational culture."
+                        }
+                    ]
+                },
+                {
+                    "type": "related",
+                    "title": "Featured Thinking",
+                    "pages": [
+                        "business-and-project-consulting",
+                        "business-assessment-diagnosis"
+                    ]
+                }
+            ]
         }
-      ]
-    },
-    {
-      "slug": "services",
-      "nav": "Services",
-      "title": "Our Services | Innovate & Flourish",
-      "description": "Business and project consulting, assessment and diagnosis, process and system design, technology and data solutions, partnerships and acquisitions.",
-      "sections": [
-        {
-          "type": "banner",
-          "title": "Our Services"
-        },
-        {
-          "type": "services",
-          "style": "cards"
-        },
-        {
-          "type": "cta",
-          "title": "Join Our Professional Community",
-          "text": "Connect with like-minded professionals, share expertise, and grow together. Our community is built on collaboration, knowledge sharing, and mutual success.",
-          "button": "Book a Session",
-          "link": "booking"
-        }
-      ]
-    },
-    {
-      "slug": "about",
-      "nav": "About Us",
-      "title": "About Us | Innovate & Flourish",
-      "description": "Seasoned consultants with diverse industry experience, helping small and medium-sized businesses prepare for growth and acquisition.",
-      "sections": [
-        {
-          "type": "banner",
-          "title": "About Us",
-          "text": "Whatever your business goals for the future, we are ready to collaborate with you to develop a solution to get you there."
-        },
-        {
-          "type": "intro",
-          "title": "Who We Are",
-          "text": [
-            "Innovate and Flourish provides business consulting services to help achieve your business goals. We also help position small to medium sized businesses for growth and acquisition.",
-            "We understand the complexities of organizational dynamics and provide insights that lead to actionable results. Our team comprises seasoned consultants with diverse industry experience and a proven track record of success."
-          ],
-          "image": "reviewing-reports",
-          "alt": "Two people going through printed charts together",
-          "stats": [
-            {
-              "number": "15+",
-              "label": "Projects Completed"
-            },
-            {
-              "number": "5+",
-              "label": "Industries Served"
-            },
-            {
-              "number": "10+",
-              "label": "Years Experience"
-            }
-          ]
-        },
-        {
-          "type": "points",
-          "title": "Our Core Services",
-          "text": "Comprehensive business consulting solutions tailored to your needs",
-          "items": [
-            {
-              "icon": "user-check",
-              "title": "Experienced Professionals",
-              "text": "We help businesses navigate challenges and achieve their strategic goals. By conducting thorough assessments to identify gaps, we guide businesses in developing actionable roadmaps, optimizing processes, and recommending transformative changes."
-            },
-            {
-              "icon": "target",
-              "title": "Customized Solutions",
-              "text": "Our approach involves a careful assessment of your business, the dynamic market landscape, and emerging trends, utilizing our extensive expertise and industry knowledge to craft innovative solutions tailored to your strategic objectives."
-            },
-            {
-              "icon": "lightbulb",
-              "title": "Technology & Innovation",
-              "text": "As a team of experienced professionals from various industries, we are committed to assisting small and medium-sized businesses in reaching their strategic objectives through analyzing and improving business processes, leveraging technology solutions, and implementing innovative strategies."
-            }
-          ]
-        },
-        {
-          "type": "values",
-          "title": "Our Values",
-          "items": [
-            {
-              "title": "Excellence",
-              "text": "We strive for excellence in every project, delivering high-quality solutions that exceed expectations."
-            },
-            {
-              "title": "Innovation",
-              "text": "We embrace innovative approaches and cutting-edge technologies to solve complex business challenges."
-            },
-            {
-              "title": "Growth",
-              "text": "We are dedicated to driving sustainable growth for our clients and their businesses."
-            },
-            {
-              "title": "Partnership",
-              "text": "We build long-term partnerships based on trust, collaboration, and mutual success."
-            }
-          ]
-        },
-        {
-          "type": "cta",
-          "title": "Join Our Professional Community",
-          "text": "Connect with like-minded professionals, share expertise, and grow together. Our community is built on collaboration, knowledge sharing, and mutual success.",
-          "button": "Book a Session",
-          "link": "booking"
-        }
-      ]
-    },
-    {
-      "slug": "contact",
-      "nav": "Contact",
-      "title": "Contact Us | Innovate & Flourish",
-      "description": "Talk to Innovate & Flourish about your strategic objectives. Monday to Friday, 8am to 4pm MST.",
-      "sections": [
-        {
-          "type": "banner",
-          "title": "Contact Us",
-          "text": "Ready to transform your business? Let's discuss how we can help you achieve your strategic objectives and drive sustainable growth."
-        },
-        {
-          "type": "contact",
-          "title": "Get in touch",
-          "hoursTitle": "Business Hours",
-          "hoursText": "We're here when you need us",
-          "hours": "Mon-Fri: 8am to 4pm MST",
-          "emailTitle": "Mail Us",
-          "emailText": "Send us an email anytime",
-          "phoneTitle": "Call Us",
-          "phoneText": "Mon-Fri from 8am to 4pm MST",
-          "form": {
-            "name": "Name",
-            "email": "Email",
-            "message": "Message",
-            "button": "Send"
-          }
-        }
-      ]
-    },
-    {
-      "slug": "booking",
-      "nav": "Book a Session",
-      "noMenu": true,
-      "title": "Book a Session | Innovate & Flourish",
-      "description": "Choose a time to talk with Innovate & Flourish.",
-      "sections": [
-        {
-          "type": "banner",
-          "title": "Booking"
-        },
-        {
-          "type": "booking",
-          "url": "https://calendly.com/innovateandflourish",
-          "button": "Open the calendar in a new tab"
-        }
-      ]
-    },
-    {
-      "slug": "business-and-project-consulting",
-      "nav": "Business and Project Consulting",
-      "parent": "services",
-      "title": "Business and Project Consulting | Innovate & Flourish",
-      "description": "Our Business Consulting and Project Advisory Services are designed to help organizations successfully execute their strategic initiatives while maximizing…",
-      "card": {
-        "image": "strategy",
-        "alt": "Diagram of connected steps over a city skyline",
-        "text": "Our Business Consulting and Project Advisory Services are designed to help organizations successfully execute their strategic initiatives while maximizing efficiency, mitigating risks, and delivering value."
-      },
-      "sections": [
-        {
-          "type": "banner",
-          "title": "Business and Project Consulting"
-        },
-        {
-          "type": "detail",
-          "image": "strategy",
-          "alt": "Diagram of connected steps over a city skyline",
-          "text": [
-            "Our Business Consulting and Project Advisory Services are designed to help organizations successfully execute their strategic initiatives while maximizing efficiency, mitigating risks, and delivering value. We partner with clients to provide tailored solutions that align with their goals, ensuring seamless execution and measurable outcomes.",
-            "Whether you are launching a new initiative, enhancing your current project management practices, or driving complex programs, our business consulting and project advisory services provide the expertise and support needed to achieve success."
-          ],
-          "listTitle": "Other Services",
-          "helpTitle": "How can we help you?",
-          "helpText": "We're here to support your goals—whether it's solving a problem, exploring new ideas, or streamlining your workflow. Let us know what you need.",
-          "button": "Contact Us",
-          "link": "contact"
-        },
-        {
-          "type": "points",
-          "hidden": true,
-          "title": "Why Choose Us?",
-          "items": [
-            {
-              "icon": "building-2",
-              "title": "Industry Expertise",
-              "text": "Extensive experience across diverse industries, ensuring relevant insights and proven solutions."
-            },
-            {
-              "icon": "target",
-              "title": "Tailored Approach",
-              "text": "Customized strategies to meet the unique challenges and goals of each client."
-            },
-            {
-              "icon": "award",
-              "title": "Proven Results",
-              "text": "A track record of enabling organizations to achieve significant improvements in efficiency, collaboration, and outcomes."
-            },
-            {
-              "icon": "handshake",
-              "title": "Collaborative Partnership",
-              "text": "Working closely with your team to foster alignment, knowledge transfer, and long-term value."
-            }
-          ]
-        },
-        {
-          "type": "related",
-          "title": "Featured Thinking",
-          "pages": [
-            "business-assessment-diagnosis",
-            "business-process-system-design"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "business-assessment-diagnosis",
-      "nav": "Business Assessment & Diagnosis",
-      "parent": "services",
-      "title": "Business Assessment & Diagnosis | Innovate & Flourish",
-      "description": "Our business assessment practice area involves a comprehensive evaluation of the internal structure, operations, culture, and effectiveness.",
-      "card": {
-        "image": "assessment",
-        "alt": "Three colleagues reviewing results at a boardroom table",
-        "text": "Our business assessment practice area involves a comprehensive evaluation of the internal structure, operations, culture, and effectiveness."
-      },
-      "sections": [
-        {
-          "type": "banner",
-          "title": "Business Assessment & Diagnosis"
-        },
-        {
-          "type": "detail",
-          "image": "assessment",
-          "alt": "Three colleagues reviewing results at a boardroom table",
-          "text": [
-            "Our business assessment practice area involves a comprehensive evaluation of the internal structure, operations, culture, and effectiveness. The purpose of this assessment is to identify strengths, weaknesses, opportunities, and threats to improve overall performance and align the business with its goals and strategy.",
-            "This assessment may be undertaken as a precursor to strategic planning, transformation efforts, or to improve decision-making and resource allocation. It provides actionable insights and recommendations to improve business health, performance, and sustainability, ensuring the organization is well-positioned to meet its goals and adapt to future challenges.",
-            "Within the business diagnosis practice, we offer tailored services focused on specific areas of the business."
-          ],
-          "listTitle": "Other Services",
-          "helpTitle": "How can we help you?",
-          "helpText": "We're here to support your goals—whether it's solving a problem, exploring new ideas, or streamlining your workflow. Let us know what you need.",
-          "button": "Contact Us",
-          "link": "contact"
-        },
-        {
-          "type": "points",
-          "hidden": true,
-          "title": "Why Choose Us?",
-          "items": [
-            {
-              "icon": "award",
-              "title": "Proven Expertise",
-              "text": "Our team comprises seasoned consultants with diverse industry experience and a track record of success. We understand the complexities of organizational dynamics and provide insights that lead to actionable results."
-            },
-            {
-              "icon": "target",
-              "title": "Customized Solutions",
-              "text": "We believe that every organization is unique. Our assessments are tailored to your specific needs, ensuring we address your challenges and align with your goals."
-            },
-            {
-              "icon": "chart-line",
-              "title": "Data-Driven Approach",
-              "text": "Using advanced tools and analytics, we provide evidence-based insights that enable you to make informed decisions. Our assessments go beyond surface-level observations, delivering a comprehensive view of your organization."
-            },
-            {
-              "icon": "compass",
-              "title": "Holistic Perspective",
-              "text": "We examine your organization from multiple angles, including leadership, culture, processes, and performance, to identify opportunities for improvement and growth."
-            },
-            {
-              "icon": "users",
-              "title": "Collaborative Process",
-              "text": "Partnering with us means you’re part of the journey. We work closely with your team to ensure our recommendations are practical, achievable, and embraced by stakeholders."
-            },
-            {
-              "icon": "trending-up",
-              "title": "Commitment to Results",
-              "text": "Your success is our priority. We measure our performance by the tangible improvements we help you achieve, whether it’s enhancing productivity, streamlining operations, or fostering a stronger organizational culture."
-            }
-          ]
-        },
-        {
-          "type": "related",
-          "title": "Featured Thinking",
-          "pages": [
-            "business-and-project-consulting",
-            "business-process-system-design"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "business-process-system-design",
-      "nav": "Business Process & System Design",
-      "parent": "services",
-      "title": "Business Process & System Design | Innovate & Flourish",
-      "description": "In business process design, we help with strategic and methodical creation and optimization of workflows within an organization to improve efficiency…",
-      "card": {
-        "image": "process-design",
-        "alt": "Two consultants mapping a workflow on a whiteboard",
-        "text": "In business process design, we help with strategic and methodical creation and optimization of workflows within an organization to improve efficiency, reduce costs, and achieve specific business objectives."
-      },
-      "sections": [
-        {
-          "type": "banner",
-          "title": "Business Process & System Design"
-        },
-        {
-          "type": "detail",
-          "image": "process-design",
-          "alt": "Two consultants mapping a workflow on a whiteboard",
-          "text": [
-            "In business process design, we help with strategic and methodical creation and optimization of workflows within an organization to improve efficiency, reduce costs, and achieve specific business objectives. This service involves analyzing existing processes, identifying inefficiencies or bottlenecks, and creating streamlined processes that align with the strategic goals.",
-            "Our approach includes designing new, more efficient processes, and continuously monitoring them for optimization, and emphasizes efficiency, automation, and alignment with the goals, while also ensuring employee buy-in and adaptability.",
-            "Our goal is to design processes that are effective, efficient, flexible, and customer oriented."
-          ],
-          "listTitle": "Other Services",
-          "helpTitle": "How can we help you?",
-          "helpText": "We're here to support your goals—whether it's solving a problem, exploring new ideas, or streamlining your workflow. Let us know what you need.",
-          "button": "Contact Us",
-          "link": "contact"
-        },
-        {
-          "type": "points",
-          "hidden": true,
-          "title": "Why Choose Us?",
-          "items": [
-            {
-              "icon": "award",
-              "title": "Proven Expertise",
-              "text": "Our team brings years of experience in analyzing and redesigning business processes across industries, ensuring solutions that are both innovative and practical."
-            },
-            {
-              "icon": "target",
-              "title": "Custom-Tailored Solutions",
-              "text": "We understand that every business is unique, and our approach is designed to address specific operational challenges and goals."
-            },
-            {
-              "icon": "chart-line",
-              "title": "Data-Driven Approach",
-              "text": "Leveraging advanced analytics tools, we provide insights that guide precise and impactful process improvements."
-            },
-            {
-              "icon": "layers",
-              "title": "End-to-End Support",
-              "text": "From initial assessments to implementation and continuous optimization, we stay with you throughout your transformation journey."
-            },
-            {
-              "icon": "trending-up",
-              "title": "Measurable Results",
-              "text": "Our strategies are focused on delivering tangible outcomes, such as cost savings, increased efficiency, and improved customer satisfaction."
-            }
-          ]
-        },
-        {
-          "type": "related",
-          "title": "Featured Thinking",
-          "pages": [
-            "business-and-project-consulting",
-            "business-assessment-diagnosis"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "technology-data-solutions",
-      "nav": "Technology & Data Solutions",
-      "parent": "services",
-      "title": "Technology & Data Solutions | Innovate & Flourish",
-      "description": "Through our technology consulting practice, our team provides expert advice, strategic planning, and practical implementation solutions to help businesses…",
-      "card": {
-        "image": "technology",
-        "alt": "Team around a table of data displays in a server room",
-        "text": "Through our technology consulting practice, our team provides expert advice, strategic planning, and practical implementation solutions to help businesses optimize their use of technology."
-      },
-      "sections": [
-        {
-          "type": "banner",
-          "title": "Technology & Data Solutions"
-        },
-        {
-          "type": "detail",
-          "image": "technology",
-          "alt": "Team around a table of data displays in a server room",
-          "text": [
-            "Through our technology consulting practice, our team provides expert advice, strategic planning, and practical implementation solutions to help businesses optimize their use of technology. We work with businesses to improve efficiency, solve technical challenges, and align technology with business goals.",
-            "The key areas of technology consulting practice include IT strategy and planning, digital transformation, cybersecurity and risk management, cloud computing, data and analytics, and emerging technologies.",
-            "Our data-driven business solutions involve the use of data analytics, insights, and technologies to inform decision-making, improve business processes, and drive innovation. These solutions help our clients to harness the power of data—whether from customers, markets, operations, or internal processes—to optimize performance, enhance customer experience, and gain a competitive edge.",
-            "Our goal is to allow businesses to leverage data as a core asset, transforming raw information into actionable insights that drive strategic decisions, operational efficiency, and customer satisfaction."
-          ],
-          "listTitle": "Other Services",
-          "helpTitle": "How can we help you?",
-          "helpText": "We're here to support your goals—whether it's solving a problem, exploring new ideas, or streamlining your workflow. Let us know what you need.",
-          "button": "Contact Us",
-          "link": "contact"
-        },
-        {
-          "type": "points",
-          "hidden": true,
-          "title": "Why Choose Us?",
-          "items": [
-            {
-              "icon": "award",
-              "title": "Proven Expertise",
-              "text": "Our team brings years of experience in analyzing and redesigning business processes across industries, ensuring solutions that are both innovative and practical."
-            },
-            {
-              "icon": "target",
-              "title": "Custom-Tailored Solutions",
-              "text": "We understand that every business is unique, and our approach is designed to address specific operational challenges and goals."
-            },
-            {
-              "icon": "chart-line",
-              "title": "Data-Driven Approach",
-              "text": "Leveraging advanced analytics tools, we provide insights that guide precise and impactful process improvements."
-            },
-            {
-              "icon": "layers",
-              "title": "End-to-End Support",
-              "text": "From initial assessments to implementation and continuous optimization, we stay with you throughout your transformation journey."
-            },
-            {
-              "icon": "trending-up",
-              "title": "Measurable Results",
-              "text": "Our strategies are focused on delivering tangible outcomes, such as cost savings, increased efficiency, and improved customer satisfaction."
-            }
-          ]
-        },
-        {
-          "type": "related",
-          "title": "Featured Thinking",
-          "pages": [
-            "business-and-project-consulting",
-            "business-assessment-diagnosis"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "partnerships-acquisitions",
-      "nav": "Partnerships & Acquisitions",
-      "parent": "services",
-      "title": "Partnerships & Acquisitions | Innovate & Flourish",
-      "description": "Innovate & Flourish is a dynamic organization dedicated to business consulting, strategic acquisition, growth, and revitalization of small businesses.",
-      "card": {
-        "image": "handshake",
-        "alt": "Two business partners shaking hands",
-        "text": "Innovate & Flourish is a dynamic organization dedicated to business consulting, strategic acquisition, growth, and revitalization of small businesses."
-      },
-      "sections": [
-        {
-          "type": "banner",
-          "title": "Partnerships & Acquisitions"
-        },
-        {
-          "type": "detail",
-          "image": "handshake",
-          "alt": "Two business partners shaking hands",
-          "text": [
-            "Innovate & Flourish is a dynamic organization dedicated to business consulting, strategic acquisition, growth, and revitalization of small businesses. Our mission is to unlock the potential of small and medium-sized enterprises by providing the resources, expertise, and operational support they need to thrive in competitive markets.",
-            "With experience across diverse industries, we prioritize sustainable growth and long-term value creation. We collaborate closely with business owners, respecting the legacy and culture of each organization while implementing tailored strategies to enhance profitability, streamline operations, and expand market reach.",
-            "At Innovate & Flourish, we are driven by a commitment to fostering entrepreneurship, creating opportunities for employees, and strengthening local economies. By acquiring and investing in promising businesses, we aim to build a portfolio of thriving enterprises that make a meaningful impact in their communities."
-          ],
-          "listTitle": "Other Services",
-          "helpTitle": "How can we help you?",
-          "helpText": "We're here to support your goals—whether it's solving a problem, exploring new ideas, or streamlining your workflow. Let us know what you need.",
-          "button": "Contact Us",
-          "link": "contact"
-        },
-        {
-          "type": "points",
-          "hidden": true,
-          "title": "Why Choose Us?",
-          "items": [
-            {
-              "icon": "award",
-              "title": "Proven Expertise",
-              "text": "Our team comprises seasoned consultants with diverse industry experience and a track record of success. We understand the complexities of organizational dynamics and provide insights that lead to actionable results."
-            },
-            {
-              "icon": "target",
-              "title": "Customized Solutions",
-              "text": "We believe that every organization is unique. Our assessments are tailored to your specific needs, ensuring we address your challenges and align with your goals."
-            },
-            {
-              "icon": "chart-line",
-              "title": "Data-Driven Approach",
-              "text": "Using advanced tools and analytics, we provide evidence-based insights that enable you to make informed decisions. Our assessments go beyond surface-level observations, delivering a comprehensive view of your organization."
-            },
-            {
-              "icon": "compass",
-              "title": "Holistic Perspective",
-              "text": "We examine your organization from multiple angles, including leadership, culture, processes, and performance, to identify opportunities for improvement and growth."
-            },
-            {
-              "icon": "users",
-              "title": "Collaborative Process",
-              "text": "Partnering with us means you’re part of the journey. We work closely with your team to ensure our recommendations are practical, achievable, and embraced by stakeholders."
-            },
-            {
-              "icon": "trending-up",
-              "title": "Commitment to Results",
-              "text": "Your success is our priority. We measure our performance by the tangible improvements we help you achieve, whether it’s enhancing productivity, streamlining operations, or fostering a stronger organizational culture."
-            }
-          ]
-        },
-        {
-          "type": "related",
-          "title": "Featured Thinking",
-          "pages": [
-            "business-and-project-consulting",
-            "business-assessment-diagnosis"
-          ]
-        }
-      ]
-    }
-  ],
-  "posts": []
+    ],
+    "posts": []
 }
